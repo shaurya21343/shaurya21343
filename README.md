@@ -1,7 +1,3 @@
-# 💫 About Me:
-I am currently learning agentic ai dev<br>
-
-
 ## 🌐 Socials:
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@dev_unknow51984) 
 
